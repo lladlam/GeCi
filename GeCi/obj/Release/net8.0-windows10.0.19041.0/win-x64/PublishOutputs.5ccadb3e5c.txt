@@ -1,0 +1,8 @@
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\GeCi.exe
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\GeCi.dll
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\GeCi.deps.json
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\GeCi.runtimeconfig.json
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\GeCi.pdb
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\Microsoft.Windows.SDK.NET.dll
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\WinRT.Runtime.dll
+C:\Users\Administrator\Desktop\GeCi\GeCi\bin\Release\net8.0-windows10.0.19041.0\win-x64\publish\Newtonsoft.Json.dll
